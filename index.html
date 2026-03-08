@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Murad | Portfolio</title>
+
+<!-- رابط أيقونات التواصل الاجتماعي -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+/* ===== قاعدة الموقع ===== */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Arial',sans-serif;}
+body{background:#0f172a;color:white;transition:background 0.5s,color 0.5s;scroll-behavior:smooth;}
+body.dark-mode{background:#f0f0f0;color:#111;}
+a{text-decoration:none;color:white;}
+a:hover{color:#38bdf8;}
+
+/* ===== الخلفية المتحركة ===== */
+body::before{
+content:'';
+position:fixed;top:0;left:0;width:100%;height:100%;
+background:linear-gradient(270deg,#38bdf8,#ff5722,#a855f7,#38bdf8);
+background-size:800% 800%;
+animation:gradient 15s ease infinite;
+z-index:-1;
+}
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* ===== التنقل ===== */
+nav{position:fixed;width:100%;background:rgba(2,6,23,0.9);padding:15px 0;display:flex;justify-content:center;z-index:100;}
+nav a{margin:0 20px;font-weight:bold;}
+nav a:hover{color:#38bdf8;}
+
+/* ===== زر الوضع الليلي ===== */
+.toggle-dark{position:fixed;top:20px;right:20px;background:#38bdf8;border:none;padding:10px 15px;border-radius:50px;cursor:pointer;z-index:101;transition:transform 0.3s;}
+.toggle-dark:hover{transform:scale(1.1);}
+
+/* ===== الهيدر ===== */
+header{text-align:center;padding:150px 20px 100px 20px;}
+header img{width:150px;border-radius:50%;border:4px solid #38bdf8;animation:float 3s ease-in-out infinite;}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-15px);}}
+header h1{font-size:48px;margin:20px 0 10px 0;}
+header p{font-size:20px;color:#a0aec0;}
+header button{background:#38bdf8;border:none;padding:12px 25px;border-radius:8px;cursor:pointer;font-size:16px;margin-top:20px;transition:transform 0.3s;}
+header button:hover{transform:scale(1.1);}
+
+/* ===== الأقسام ===== */
+section{padding:80px 20px;text-align:center;position:relative;}
+
+/* ===== المهارات ===== */
+.skills{display:flex;justify-content:center;flex-wrap:wrap;gap:25px;margin-top:40px;}
+.skill{background:#1e293b;padding:25px;border-radius:12px;width:160px;transition:transform 0.3s,background 0.3s;}
+.skill:hover{transform:translateY(-10px);background:#38bdf8;color:#111;}
+body.dark-mode .skill{background:#f0f0f0;color:#111;}
+body.dark-mode .skill:hover{background:#38bdf8;color:white;}
+
+/* ===== المشاريع ===== */
+.projects{display:flex;overflow-x:auto;gap:25px;padding:20px;margin-top:40px;}
+.project{min-width:220px;background:#1e293b;padding:25px;border-radius:12px;transition:transform 0.3s,background 0.3s;flex-shrink:0;}
+.project img{width:100%;border-radius:8px;margin-bottom:10px;}
+.project:hover{transform:translateY(-10px);background:#38bdf8;color:#111;}
+body.dark-mode .project{background:#f0f0f0;color:#111;}
+body.dark-mode .project:hover{background:#38bdf8;color:white;}
+
+/* ===== الفوتر ===== */
+footer{padding:30px;background:rgba(2,6,23,0.9);margin-top:50px;}
+
+/* ===== زر تحميل CV ===== */
+.cv-btn{background:#ff5722;color:white;padding:12px 25px;border:none;border-radius:8px;cursor:pointer;transition:transform 0.3s;margin-top:20px;}
+.cv-btn:hover{transform:scale(1.1);}
+
+/* ===== أزرار تواصل اجتماعي ===== */
+.social{margin-top:20px;}
+.social a{margin:0 10px;font-size:24px;transition:transform 0.3s;}
+.social a:hover{transform:scale(1.2);color:#38bdf8;}
+
+/* ===== التمرير السلس للمتصفح ===== */
+::-webkit-scrollbar{height:8px;}
+::-webkit-scrollbar-thumb{background:#38bdf8;border-radius:20px;}
+::-webkit-scrollbar-track{background:rgba(255,255,255,0.1);border-radius:20px;}
+</style>
+</head>
+
+<body>
+
+<!-- زر الوضع الليلي -->
+<button class="toggle-dark">🌙</button>
+
+<nav>
+<a href="#">الرئيسية</a>
+<a href="#about">عنّي</a>
+<a href="#skills">مهاراتي</a>
+<a href="#projects">مشاريعي</a>
+<a href="#contact">تواصل</a>
+</nav>
+
+<header>
+<img src="https://via.placeholder.com/150" alt="صورة شخصية">
+<h1>مرحبًا أنا Murad</h1>
+<p>مطور مواقع ومتعلم برمجة</p>
+<button onclick="alert('راسلني عبر البريد: your@email.com')">تواصل معي</button>
+<br>
+<button class="cv-btn" onclick="window.open('CV.pdf','_blank')">تحميل CV</button>
+<div class="social">
+<a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+<a href="#" target="_blank"><i class="fab fa-github"></i></a>
+<a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+</div>
+</header>
+
+<section id="about">
+<h2>عنّي</h2>
+<p>أنا مهتم بتعلم البرمجة وتطوير المواقع وبناء مشاريع احترافية على الإنترنت.</p>
+</section>
+
+<section id="skills">
+<h2>مهاراتي</h2>
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">React</div>
+<div class="skill">GitHub</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>مشاريعي</h2>
+<div class="projects">
+<div class="project">
+<img src="https://via.placeholder.com/220x120">
+<h3>موقع شخصي</h3>
+<p>موقعي الشخصي على الإنترنت.</p>
+<a href="#" target="_blank">عرض المشروع</a>
+</div>
+<div class="project">
+<img src="https://via.placeholder.com/220x120">
+<h3>متجر تجريبي</h3>
+<p>مشروع متجر إلكتروني احترافي.</p>
+<a href="#" target="_blank">عرض المشروع</a>
+</div>
+<div class="project">
+<img src="https://via.placeholder.com/220x120">
+<h3>مشروع React</h3>
+<p>تطبيق ويب حديث باستخدام React.</p>
+<a href="#" target="_blank">عرض المشروع</a>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>تواصل معي</h2>
+<p>Email: your@email.com</p>
+<div class="social">
+<a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+<a href="#" target="_blank"><i class="fab fa-github"></i></a>
+<a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Murad</p>
+</footer>
+
+<script>
+// ===== زر الوضع الليلي =====
+const toggle = document.querySelector('.toggle-dark');
+toggle.addEventListener('click', ()=>{
+document.body.classList.toggle('dark-mode');
+});
+</script>
+
+</body>
+  </html>
